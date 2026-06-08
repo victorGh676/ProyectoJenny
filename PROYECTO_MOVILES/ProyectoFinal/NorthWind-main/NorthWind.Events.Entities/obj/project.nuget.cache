@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "0ORZiLsTPr8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\victo\\Downloads\\Proyecto Jenny\\PROYECTO_MOVILES\\ProyectoFinal\\NorthWind-main\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\victo\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.8\\microsoft.extensions.dependencyinjection.abstractions.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

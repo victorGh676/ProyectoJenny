@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "RsbpSKvyER4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\victo\\Downloads\\Proyecto Jenny\\PROYECTO_MOVILES\\ProyectoFinal\\NorthWind-main\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\victo\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.8\\microsoft.extensions.dependencyinjection.abstractions.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

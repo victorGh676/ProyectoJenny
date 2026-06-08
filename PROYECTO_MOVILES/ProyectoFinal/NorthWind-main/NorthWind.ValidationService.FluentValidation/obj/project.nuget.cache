@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "axrPKPoOUf8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\victo\\Downloads\\Proyecto Jenny\\PROYECTO_MOVILES\\ProyectoFinal\\NorthWind-main\\NorthWind.ValidationService.FluentValidation\\NorthWind.ValidationService.FluentValidation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\victo\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512",
+    "C:\\Users\\victo\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.6\\microsoft.extensions.dependencyinjection.abstractions.9.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}

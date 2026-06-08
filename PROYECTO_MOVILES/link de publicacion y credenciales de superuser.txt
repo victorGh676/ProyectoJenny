@@ -1,0 +1,11 @@
+https://northwinddbm.netlify.app/
+
+admin@gmail.com
+
+Admin123#
+
+comandos fronted svelte: npm run dev
+
+proyecto movil: flutter run 
+
+code .
